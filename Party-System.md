@@ -1,3 +1,21 @@
+## Creating / Joining a Party
+
+#### Creating a Party
+To create or join a party. Simply open the CustomNPC+ in-game or press the CNPC+ Keybind. Click the party tab on the right-hand side, then press `Create a Party`. Once a party is created, you can type in the Username of any player currently online.
+
+![2024-03-07_15 06 44](https://github.com/KAMKEEL/CustomNPC-Plus/assets/28842281/b032fff4-6738-461f-9c6d-a23313ebbedf)
+
+#### Setting a Quest
+To set a quest to your party, the quest must first have party access. To create a party quest see below "LINK PARTY OPTIONS". To figure out if a quest has valid party availability, head to your Quest Log. If the `Party` button appears, then the quest can be set to a party! You can also see other information about the quest for the party. 
+![2024-03-07_15 10 01](https://github.com/KAMKEEL/CustomNPC-Plus/assets/28842281/1186e41b-d091-4471-83be-cc49766f458e)
+
+Once enabled, you should be able to see your current party objectives in your Party Tab.
+
+![2024-03-07_15 10 16](https://github.com/KAMKEEL/CustomNPC-Plus/assets/28842281/7185d14c-376b-466a-a819-0f8dbf33970e)
+
+#### Joining a Party
+If you receive an invite from a player to join a party. Your invites will be present within the Party Tab as long as you do not have a current party. Simply click the name of the party host and click accept to join their part.
+
 ## Party System Options
 
 The party system is a new feature in CustomNPC+! The party system can only be used on Quests that enable Party Options. To do so, head to your Quest and click `Edit`. Then within that menu click `Party Options`, once enabled you should see all available options. Here are the details for each of them.
