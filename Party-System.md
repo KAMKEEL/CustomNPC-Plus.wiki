@@ -2,8 +2,8 @@
 
 The party system is a new feature in CustomNPC+! The party system can only be used on Quests that enable Party Options. To do so, head to your Quest and click `Edit`. Then within that menu click `Party Options`, once enabled you should see all available options. Here are the details for each of them.
 
-<img src="https://github.com/KAMKEEL/CustomNPC-Plus/assets/28842281/55349c0c-a326-46e3-8cfb-ae9c067c2dbc" alt="Image 1" style="width:30%;">
-<img src="https://github.com/KAMKEEL/CustomNPC-Plus/assets/28842281/96e931c2-dc77-47aa-a568-3cc49466a802" alt="Image 2" style="width:50%;">
+![2024-03-07_15 04 39](https://github.com/KAMKEEL/CustomNPC-Plus/assets/28842281/928c6728-b866-4370-a94b-507b59557d2c)
+![2024-03-07_15 04 37](https://github.com/KAMKEEL/CustomNPC-Plus/assets/28842281/94c8ad75-e93e-47f7-be15-2c09564c00cf)
 
 #### Allow Partying
 - **Description:** Enables party functionality for a quest, allowing players to team up to complete objectives together.
