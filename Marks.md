@@ -1,4 +1,5 @@
 Marks give the creator the ability to add symbols above an NPC that show up under specific `Availability Options`. This is a feature backported from `1.12` CNPCs.
+
 ![2024-03-07_15 16 44](https://github.com/KAMKEEL/CustomNPC-Plus/assets/28842281/8c5cccb2-df48-43d9-9e17-d5543dc9a923)
 
 #### Enabling Marks
