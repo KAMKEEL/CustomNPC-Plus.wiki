@@ -1,6 +1,6 @@
 # Item Attribute System
 
-The Item Attribute System lets you enhance items with custom modifiers using commands and permission nodes—no GUIs required. Attributes are stored in the item's NBT under the `"RPGCore"` tag, with separate sub-tags for standard attributes, magic attributes, and requirements.
+The Item Attribute System lets you enhance items with custom modifiers using commands and permission nodes—no GUIs required. Attributes are stored in the item's NBT under the `"RPGCore"` tag, with separate sub-tags for standard attributes, magic attributes, and requirements. They can be on held items or armors.
 
 ---
 
@@ -61,6 +61,19 @@ Permission: `cnpc.kamkeel.attribute.apply`
 `/kam attribute requirement <apply|remove> <requirement> [value]`
   Example: `/kam attribute requirement apply quest_active 2`
   Applies a requirement (such as an active quest) with the specified value.
+
+## Viewing ToolTips
+
+CNPC+ provides a detailed tooltip for items with attributes. To view the tooltip:
+- **Keybind:** Hold down the CNPC+ key while hovering over an item.
+- **Tooltip Contents:**  
+  - **Base Attributes:** Primary values like Health, Main Attack Damage, Neutral Damage.
+  - **Modifiers:** Percentage boosts such as Main Attack Boost and Neutral Boost.
+  - **Stats & Info:** Additional data such as Critical Chance and Critical Damage.
+  - **Magic Attributes:** Details of magic-based attributes, including Magic Damage, Magic Boost, Magic Defense, and Magic Resistance, along with their associated magic IDs.
+  - **Requirements:** Displays any applied requirements and indicates whether they are met.
+
+This dynamic tooltip helps players quickly assess the attribute effects on their equipment.
 
 ## Attribute Damage Calculator
 
@@ -194,5 +207,3 @@ Commands are protected by permission nodes generated using the following scheme:
 - Apply Attribute: cnpc.kamkeel.attribute.apply
 - Remove Attribute: cnpc.kamkeel.attribute.remove
 - Manage Requirements: cnpc.kamkeel.attribute.requirement
-
-
