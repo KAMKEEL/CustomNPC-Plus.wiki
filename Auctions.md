@@ -29,7 +29,7 @@ There are two ways to open the Auction interface:
 2. **Command:**
 &nbsp; Use `/auction open` to open the Auction GUI directly without needing an NPC.
 
-<!-- ![Auction NPC Auctioneer Role](PLACEHOLDER_AUCTIONEER_ROLE.png) -->
+<img width="854" height="480" alt="2026-03-09_14 53 20" src="https://github.com/user-attachments/assets/a803d182-a9f8-4c70-9a94-077e27e34c43" />
 
 ---
 
@@ -41,7 +41,7 @@ The Auction GUI has three tabs accessible from the top of the interface:
 
 Browse all active auctions in a **9x5 grid** (45 items per page) with pagination.
 
-<!-- ![Auction Listings Page](PLACEHOLDER_LISTINGS_PAGE.png) -->
+<img width="854" height="480" alt="2026-03-09_14 54 05" src="https://github.com/user-attachments/assets/80c100ea-09a0-4140-b9ec-5a8824bb34a6" />
 
 - **Search:** Click the search button to open a filter dialog. Search by item name or seller name.
 - **Sort Options:**
@@ -53,7 +53,7 @@ Browse all active auctions in a **9x5 grid** (45 items per page) with pagination
 
 Click any listing to open the **Bidding Details** screen.
 
-<!-- ![Auction Search Filter](PLACEHOLDER_SEARCH_FILTER.png) -->
+<img width="854" height="480" alt="2026-03-09_14 54 17" src="https://github.com/user-attachments/assets/2ef38eea-4b29-4510-82bd-63a95d74b9b2" />
 
 ---
 
@@ -61,9 +61,9 @@ Click any listing to open the **Bidding Details** screen.
 
 Create a new auction listing from this tab.
 
-<!-- ![Auction Sell Page](PLACEHOLDER_SELL_PAGE.png) -->
+<img width="854" height="480" alt="2026-03-09_14 54 17" src="https://github.com/user-attachments/assets/af0b9cda-34d2-4086-b4a7-80cf9eac384a" />
 
-1. **Drag an item** from your inventory into the auction sell slot.
+1. **Click an item** from your inventory into the auction sell slot.
 2. **Set a starting price** (must be at or above the minimum listing price).
 3. **(Optional) Set a buyout price** — toggle the buyout option and enter a price higher than the starting price.
 4. **Confirm** — The listing fee is deducted from your balance and the auction goes live.
@@ -79,7 +79,7 @@ Create a new auction listing from this tab.
 
 View and manage your auction activity.
 
-<!-- ![Auction Trades Page](PLACEHOLDER_TRADES_PAGE.png) -->
+<img width="854" height="480" alt="2026-03-09_14 55 13" src="https://github.com/user-attachments/assets/e347aa7b-dd73-4734-ab02-9ed0fedda17d" />
 
 Items in the Trades tab are color-coded by status:
 
@@ -99,7 +99,7 @@ Items in the Trades tab are color-coded by status:
 
 Click any listing in the Listings tab to open the **Bidding Details** screen.
 
-<!-- ![Auction Bidding Screen](PLACEHOLDER_BIDDING_SCREEN.png) -->
+<img width="854" height="480" alt="2026-03-09_14 55 54" src="https://github.com/user-attachments/assets/a390173e-1558-44fe-b9ee-7d540328ab3b" />
 
 From here you can:
 
@@ -115,8 +115,8 @@ From here you can:
 - If you are **outbid**, your currency is automatically returned as a refund claim with a notification.
 - If the current high bidder uses **buyout**, they only pay the difference between their existing bid and the buyout price.
 
-<!-- ![Bid Confirmation Dialog](PLACEHOLDER_BID_DIALOG.png) -->
-<!-- ![Buyout Confirmation Dialog](PLACEHOLDER_BUYOUT_DIALOG.png) -->
+<img width="854" height="480" alt="2026-03-09_14 56 06" src="https://github.com/user-attachments/assets/6e657d02-3ad5-4d0d-b1eb-0c6e4d117ae9" />
+<img width="854" height="480" alt="2026-03-09_14 56 21" src="https://github.com/user-attachments/assets/66771614-3c38-4e30-bdb1-8888718c6c4c" />
 
 ---
 
@@ -310,8 +310,6 @@ All auction settings are located in the config file at:
 
 Any NPC can be assigned the **Auctioneer** role to serve as an auction access point.
 
-<!-- ![NPC Auctioneer Role Setup](PLACEHOLDER_AUCTIONEER_SETUP.png) -->
-
 1. Open the NPC editor.
 2. Navigate to the **Advanced** tab.
 3. Set the **Role** to `Auctioneer`.
@@ -327,7 +325,7 @@ Any NPC can be assigned the **Auctioneer** role to serve as an auction access po
 
 Administrators can create **global listings** — auctions that are not owned by any player. These are useful for server shops or admin-run sales.
 
-<!-- ![Admin Global Listing Creation](PLACEHOLDER_ADMIN_CREATE.png) -->
+<img width="854" height="480" alt="2026-03-09_14 58 11" src="https://github.com/user-attachments/assets/92cc1d6b-db5c-4ef8-b850-91234810f9db" />
 
 - Access the admin auction GUI via the **Global NPC Manager** (Auction section).
 - **Create Tab:** Set the item, custom seller name (e.g., "Server Shop"), starting price, buyout price, and duration.
@@ -341,9 +339,9 @@ From the admin GUI, administrators can:
 - **Stop/Cancel** any auction — refunding bidders and returning items.
 - View and claim **global claims** (items/currency from global listings).
 
-<!-- ![Admin Manage Auctions](PLACEHOLDER_ADMIN_MANAGE.png) -->
+<img width="854" height="480" alt="2026-03-09_14 57 46" src="https://github.com/user-attachments/assets/bbc5ba41-8186-4e3b-bb39-7cf98f6cd9a6" />---
 
----
+<img width="854" height="480" alt="2026-03-09_14 58 18" src="https://github.com/user-attachments/assets/6730b0b1-dd3e-4d1b-aee6-e39e74243539" />
 
 ## Notifications
 
