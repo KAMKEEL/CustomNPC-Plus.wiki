@@ -163,7 +163,7 @@ IDLE → WINDUP → ACTIVE → Complete
 
 Telegraphs are visual warnings shown during the wind-up phase, previewing where an ability will land.
 
-<!-- ![Telegraph Examples](placeholder_telegraph_shapes.png) -->
+<img width="854" height="480" alt="2026-03-09_14 45 10" src="https://github.com/user-attachments/assets/e5f4a541-bdf4-4623-8e8f-f280a3ebd960" />
 
 ### Shapes
 | Shape | Parameters | Description |
@@ -203,7 +203,7 @@ Players receive abilities through commands (see [Commands](#commands)). Once unl
 
 The Ability Hotbar is a HUD carousel with **12 assignable slots**.
 
-<!-- ![Ability Hotbar](placeholder_ability_hotbar.png) -->
+<img width="854" height="480" alt="2026-03-09_14 47 06" src="https://github.com/user-attachments/assets/23ca5e9d-d799-4a28-8af0-034eeb7eead5" />
 
 - **Cycle** through abilities using keybinds or scroll wheel + HUD key
 - **Double-press** within 10 ticks to cancel an active ability
@@ -228,7 +228,7 @@ You can customize the hotbar appearance through the **in-game HUD Editor**:
 2. Click the **Settings** tab
 3. Click **Edit** next to "HUD"
 
-<!-- ![HUD Editor](placeholder_hud_editor.png) -->
+<img width="854" height="480" alt="2026-03-09_14 45 50" src="https://github.com/user-attachments/assets/ef766e3c-756d-4890-b6ec-8ff75c57c2ef" />
 
 **In the HUD Editor you can:**
 - **Drag** the hotbar to reposition it anywhere on screen
@@ -250,7 +250,7 @@ You can customize the hotbar appearance through the **in-game HUD Editor**:
 2. Click the **Abilities** tab
 3. Drag abilities from your unlocked list into the 12 hotbar slots
 
-<!-- ![Ability Assignment GUI](placeholder_ability_assignment.png) -->
+<img width="854" height="480" alt="2026-03-09_14 47 52" src="https://github.com/user-attachments/assets/fa76ac78-c0e9-435a-975e-b2e47af3d309" />
 
 ### Player Ability Conditions
 
@@ -273,7 +273,8 @@ NPCs use abilities differently from players:
 - **Conditions** determine when an NPC will use specific abilities during combat
 - Configure through the NPC editor: **Advanced → Abilities**
 
-<!-- ![NPC Ability Config](placeholder_npc_ability_config.png) -->
+<img width="854" height="480" alt="2026-03-09_14 48 08" src="https://github.com/user-attachments/assets/570a5a7b-b534-43a9-93b7-e28e80907ec8" />
+<img width="854" height="480" alt="2026-03-09_14 48 15" src="https://github.com/user-attachments/assets/b6f56d19-6f0e-4ccc-83a4-ee2fdc18be51" />
 
 ### NPC Ability Conditions
 
@@ -291,7 +292,7 @@ NPCs use abilities differently from players:
 
 Chained Abilities let you link multiple abilities into a combo sequence.
 
-<!-- ![Chained Ability Config](placeholder_chained_ability_config.png) -->
+<img width="854" height="480" alt="2026-03-09_14 49 50" src="https://github.com/user-attachments/assets/38d66620-5239-4ebd-bb84-bbd853e18642" />
 
 ### Properties
 | Property | Description |
@@ -324,7 +325,7 @@ Each step in the chain specifies:
 
 Abilities can have custom multi-layered icons for the HUD:
 
-<!-- ![Ability Icons](placeholder_ability_icons.png) -->
+<img width="854" height="480" alt="2026-03-09_14 50 38" src="https://github.com/user-attachments/assets/57b440d6-47e8-4fdf-9e7a-31db25267a42" />
 
 - Up to **3 texture layers** per icon, each with its own texture, UV coordinates, and tint color
 - **Animation** support with configurable frame count and timing
