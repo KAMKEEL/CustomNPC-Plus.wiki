@@ -61,7 +61,7 @@ Click any listing to open the **Bidding Details** screen.
 
 Create a new auction listing from this tab.
 
-<img width="854" height="480" alt="2026-03-09_14 54 17" src="https://github.com/user-attachments/assets/af0b9cda-34d2-4086-b4a7-80cf9eac384a" />
+<img width="854" height="480" alt="2026-03-09_14 54 42" src="https://github.com/user-attachments/assets/bb8bfd74-c5bc-4df6-b2fc-37aea189cd82" />
 
 1. **Click an item** from your inventory into the auction sell slot.
 2. **Set a starting price** (must be at or above the minimum listing price).
